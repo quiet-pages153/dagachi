@@ -1,5 +1,5 @@
-// 오프라인 저장. dagachi-v20는 build.py가 판 번호로 바꾼다.
-const CACHE = 'dagachi-v20';
+// 오프라인 저장. dagachi-v21는 build.py가 판 번호로 바꾼다.
+const CACHE = 'dagachi-v21';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const PREFIX = CACHE.replace(/-v\d+$/, '-');
 const VERSION = Number(CACHE.slice(PREFIX.length + 1));
